@@ -3,8 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapi.client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapi.client\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapi.client\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\migrations\\20261221010305_addchatmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\migrations\\20261221010305_addchatmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\data\\catalogapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,11 +46,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvzQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T01:15:14.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Views\\Chat\\Index.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Chat\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Views\\Chat\\Index.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Chat\\Index.cshtml",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T01:14:50.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApi.Client\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:14:07.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Program.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Program.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Program.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:12:02.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:11:40.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:10:39.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "20261221010305_AddChatMessages.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
@@ -39,7 +141,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "CatalogApiDbContext.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
@@ -47,12 +149,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T01:02:20.966Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-21T01:02:20.966Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "ChatMessage.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Models\\ChatMessage.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Models\\ChatMessage.cs",
@@ -60,8 +161,7 @@
               "RelativeToolTip": "CatalogApiPr2\\Models\\ChatMessage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T01:02:05.425Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-21T01:02:05.425Z"
             }
           ]
         }

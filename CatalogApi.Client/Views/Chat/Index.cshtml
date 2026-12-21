@@ -1,0 +1,157 @@
+﻿@{
+    ViewData["Title"] = "Чат SignalR";
+}
+
+<h2 class="mb-3">Чат реального времени (SignalR)</h2>
+
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <div class="card">
+            <div class="card-header">Подключение</div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label class="form-label">Ваше имя:</label>
+                    <input type="text" id="userName" class="form-control" placeholder="Например, Иван" />
+                </div>
+
+                <button id="connectBtn" class="btn btn-primary w-100 mb-2">Подключиться</button>
+
+                <div id="status" class="small text-muted">Не подключено</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">Сообщения</div>
+            <div class="card-body">
+                <div id="messages" style="height: 320px; overflow-y: auto; border: 1px solid #dee2e6; padding: 10px; margin-bottom: 15px; background: #f8f9fa;">
+                    <div class="text-muted">История сообщений загружается...</div>
+                </div>
+
+                <div class="row g-2 mb-2">
+                    <div class="col-md-5">
+                        <select id="messageType" class="form-select">
+                            <option value="general">Общий чат (всем)</option>
+                            <option value="private">Личное сообщение</option>
+                        </select>
+                    </div>
+                    <div class="col-md-5" id="recipientBlock" style="display:none;">
+                        <input type="text" id="recipient" class="form-control" placeholder="Кому (имя получателя)" />
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="messageInput" class="form-control" placeholder="Введите сообщение..." />
+                    <button id="sendBtn" class="btn btn-success" disabled>Отправить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script>
+        let connection = null;
+        const messagesBox = document.getElementById("messages");
+        const statusDiv = document.getElementById("status");
+        const connectBtn = document.getElementById("connectBtn");
+        const sendBtn = document.getElementById("sendBtn");
+        const userNameInput = document.getElementById("userName");
+        const messageType = document.getElementById("messageType");
+        const recipientBlock = document.getElementById("recipientBlock");
+        const recipientInput = document.getElementById("recipient");
+        const messageInput = document.getElementById("messageInput");
+
+        messageType.addEventListener("change", function () {
+            recipientBlock.style.display = this.value === "private" ? "block" : "none";
+        });
+
+        function appendMessage(prefix, text, time, cssClass) {
+            const div = document.createElement("div");
+            div.className = "mb-1 " + (cssClass || "");
+            div.innerHTML = `<small class="text-muted">[${time}]</small> <strong>${prefix}</strong>: ${text}`;
+            messagesBox.appendChild(div);
+            messagesBox.scrollTop = messagesBox.scrollHeight;
+        }
+
+        async function loadHistory() {
+            try {
+                const resp = await fetch("http://localhost:5150/api/Chat/history");
+                const history = await resp.json();
+                messagesBox.innerHTML = "";
+                if (history.length === 0) {
+                    messagesBox.innerHTML = '<div class="text-muted">Сообщений пока нет.</div>';
+                }
+                history.forEach(m => {
+                    const time = new Date(m.sentAt).toLocaleTimeString();
+                    if (m.recipient) {
+                        appendMessage(`${m.sender} → ${m.recipient} (личное)`, m.text, time, "text-primary");
+                    } else {
+                        appendMessage(m.sender, m.text, time, "");
+                    }
+                });
+            } catch (e) {
+                messagesBox.innerHTML = '<div class="text-danger">Не удалось загрузить историю с сервера API.</div>';
+            }
+        }
+
+        loadHistory();
+
+        connectBtn.addEventListener("click", async function () {
+            const userName = userNameInput.value.trim();
+            if (!userName) {
+                alert("Введите имя перед подключением!");
+                return;
+            }
+
+            connection = new signalR.HubConnectionBuilder()
+                .withUrl("http://localhost:5150/chathub")
+                .withAutomaticReconnect()
+                .build();
+
+            // Подписка на 1-й серверный метод отправки (общие сообщения)
+            connection.on("ReceiveGeneralMessage", function (sender, text, time) {
+                appendMessage(sender + " (всем)", text, time, "");
+            });
+
+            // Подписка на 2-й серверный метод отправки (личные сообщения)
+            connection.on("ReceivePrivateMessage", function (sender, recipient, text, time) {
+                appendMessage(`${sender} → ${recipient} (личное)`, text, time, "text-primary");
+            });
+
+            try {
+                await connection.start();
+                await connection.invoke("RegisterUser", userName);
+                statusDiv.textContent = "Подключено как " + userName;
+                statusDiv.className = "small text-success";
+                sendBtn.disabled = false;
+                connectBtn.disabled = true;
+                userNameInput.disabled = true;
+            } catch (err) {
+                statusDiv.textContent = "Ошибка подключения: " + err.message;
+                statusDiv.className = "small text-danger";
+            }
+        });
+
+        sendBtn.addEventListener("click", async function () {
+            const sender = userNameInput.value.trim();
+            const text = messageInput.value.trim();
+            if (!text) return;
+
+            if (messageType.value === "general") {
+                await connection.invoke("SendGeneralMessage", sender, text);
+            } else {
+                const recipient = recipientInput.value.trim();
+                if (!recipient) {
+                    alert("Укажите получателя для личного сообщения!");
+                    return;
+                }
+                await connection.invoke("SendPrivateMessage", sender, recipient, text);
+            }
+
+            messageInput.value = "";
+        });
+    </script>
+}

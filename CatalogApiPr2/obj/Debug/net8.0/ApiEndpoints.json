@@ -135,6 +135,16 @@
     ]
   },
   {
+    "ContainingType": "CatalogApi.Server.Controllers.ChatController",
+    "Method": "GetHistory",
+    "RelativePath": "api/Chat/history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CatalogApi.Server.Controllers.ProductsController",
     "Method": "GetAll",
     "RelativePath": "api/Products",

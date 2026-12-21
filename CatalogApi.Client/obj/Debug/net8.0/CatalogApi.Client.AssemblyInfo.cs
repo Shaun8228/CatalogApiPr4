@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CatalogApi.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4200d6e763a2fb58a0038b2a6a25e4d9e69f904")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+631ec0e92b13ae9ae8e81f3c558f5a76d7cc9bfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("CatalogApi.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CatalogApi.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
