@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CatalogApi.Client/1.0.0": {
+        "runtime": {
+          "CatalogApi.Client.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CatalogApi.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

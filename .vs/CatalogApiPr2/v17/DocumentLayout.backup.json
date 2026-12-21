@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\data\\catalogapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\data\\catalogapidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\documents\\github\\catalogapipr4\\catalogapipr2\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261221010305_AddChatMessages.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Migrations\\20261221010305_AddChatMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:03:05.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatalogApiDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:02:20.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "CatalogApiPr2\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\AlexK\\Documents\\GitHub\\CatalogApiPr4\\CatalogApiPr2\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "CatalogApiPr2\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T01:02:05.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
